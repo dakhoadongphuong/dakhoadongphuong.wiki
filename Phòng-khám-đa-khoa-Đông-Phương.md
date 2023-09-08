@@ -2,37 +2,38 @@
 
 Vậy điều gì đã khiến cho Phòng Khám Đa Khoa Đông Phương trở thành một trong TOP 10 cơ sở y tế uy tín ở Hà Nội? Bài viết dưới đây sẽ có review cụ thể để bệnh nhân đánh giá được chất lượng dịch vụ y tế tại đây
 
-Phòng khám có đầy đủ tính pháp lý, được Sở Y tế Hà Nội cấp phép
+# Phòng khám có đầy đủ tính pháp lý, được Sở Y tế Hà Nội cấp phép
 
 Phòng khám Đa khoa Đông Phương đã được Sở y tế cấp phép hoạt động và hoạt động dưới sự giám sát của sở. Chính vì vậy, về mặt pháp lý người dân có thể hoàn toàn yên tâm khi tăm khám. Chỉ những cơ sở y tế uy tín, đầy đủ các tiêu chí mới được cấp phép hoạt động công khai.
 
-Phòng khám được sở y tế cấp phép hoạt động
+## Phòng khám được sở y tế cấp phép hoạt động
 
 Phòng Khám Đa Khoa Đông Phương được thành lập và xây dựng dựa trên mô hình bệnh viện đa khoa tiêu chuẩn. Có thế mạnh trong lĩnh vực chăm sóc sức khỏe sinh sản, điều trị các bệnh lý nam khoa, phụ khoa, bệnh xã hội, bệnh da liễu, vô sinh – hiếm muộn. Người bệnh nếu đang gặp các vấn đề về Nam Khoa, Sản Phụ Khoa, Sức Khoẻ Sinh Sản, da liễu có thể yên tâm đến phòng khám để được thăm khám cụ thể.
 
-Các chuyên tại phòng khám Đa khoa Đông Phương
+# Các chuyên tại phòng khám Đa khoa Đông Phương
 
 Phòng khám đa khoa Đông Phương là địa chỉ chăm sóc sức khỏe sinh sản toàn diện. Phòng khám đem đến các dịch vụ y tế chất lượng cao với các chuyên khoa Nam học, Sản Phụ khoa, Bệnh lý xã hội...
 
 Cụ thể như sau:
 
-1. Nam khoa
+## 1. Nam khoa
 
 Với sứ mệnh mang lại hạnh phúc và niềm tin cho các cặp vợ chồng, khoa Nam học của Phòng khám đa khoa Nguyễn Trãi ra đời, mang đến những dịch vụ cao cấp trong việc tư vấn, khám, chẩn đoán và điều trị các bệnh phổ biến và chuyên sâu trong lĩnh vực Nam học. Mục tiêu của khoa là trở thành Khoa Nam học mạnh và hiện đại trong cả nước.
 
-Khám và điều trị các bệnh
-Bệnh về Tiết niệu
-Điều trị bệnh liên quan đến sỏi tiết niệu, thận, niệu quản, bàng quang
-Điều trị về tiền liệt tuyến, phì đại tiền liệt tuyến, đi tiểu ra máu
-Thận đa nang
-Ung thư tuyến tiền liệt
-Viêm bàng quang
-Tiểu không tự chủ
-Viêm đài bể thận
-U nang thận
-Áp xe quanh thận
-Vôi hóa tuyến tiền liệt
-Bệnh Sinh dục nam giới
+## Khám và điều trị các bệnh
+* Bệnh về Tiết niệu
+* Điều trị bệnh liên quan đến sỏi tiết niệu, thận, niệu quản, bàng quang
+* Điều trị về tiền liệt tuyến, phì đại tiền liệt tuyến, đi tiểu ra máu
+* Thận đa nang
+* Ung thư tuyến tiền liệt
+* Viêm bàng quang
+* Tiểu không tự chủ
+* Viêm đài bể thận
+* U nang thận
+* Áp xe quanh thận
+* Vôi hóa tuyến tiền liệt
+
+## Bệnh Sinh dục nam giới
 Rối loạn cương dương, yếu sinh lý, suy giảm chức năng sinh dục
 Xuất tinh sớm, không xuất tinh
 Xuất tinh ngược
@@ -42,14 +43,15 @@ Ung thư tinh hoàn
 Hẹp bao quy đầu
 Dài bao quy đầu
 Cắt bao quy đầu
-Hiếm muộn cho nam giới
+
+## Hiếm muộn cho nam giới
 Các bệnh lý liên quan đến hiếm muộn
 Xuất tinh kèm máu (máu lẫn trong tinh trùng)
 Xuất tinh xong xuất hiện máu (đi tiểu tiện ra máu)
 Ra máu sau xuất tinh (đi tiểu tiện ra máu, tự chảy máu)…
 Gói khám [Nam khoa](https://dakhoadongphuong.com/nam-khoa/)
 
-Khám tổng quát 180K (Giá gốc 905K)
+## Khám tổng quát 180K (Giá gốc 905K)
 
 Bao gồm 6 hạng mục:
 
@@ -59,7 +61,7 @@ Tổng phân tích tế bào máu
 Test Glucose
 Test dịch tuyến tiền liệt
 Test chức năng sinh lý
-2. Phụ khoa
+# 2. Phụ khoa
 
 Gói khám tổng quát[ phụ khoa](https://dakhoadongphuong.com/phu-khoa/) 180K (Giá gốc 905K)
 
@@ -73,7 +75,7 @@ Thực hiện đặt vòng tránh thai hiệu quả 99%.
 Thẩm mỹ vùng kín: Thu hẹp âm đạo, vùng kín, thu hẹp tầng sinh môn.
 Điều trị vô sinh nữ
 Gói khám ưu đãi
-3. Khoa Khám Bệnh Xã Hội
+ #  3. Khoa Khám Bệnh Xã Hội
 
 Gói khám ưu đãi 450k
 
@@ -81,7 +83,7 @@ Khám và điều trị các bệnh xã hội như bệnh sùi mào gà.
 Bệnh giang mai.
 Bệnh mụn rộp sinh dục.
 Khám và điều trị bệnh lậu.
-4. Khoa da liễu
+# 4. Khoa da liễu
 Với đội ngũ chuyên gia da liễu hàng đầu, phòng khám chuyên điều trị cách bệnh về [da liễu](https://dakhoadongphuong.com/da-lieu/).
 Viêm da, Ghẻ, Nấm, Lang ben, Zona thần kinh, Vảy nến, Mề đay, Dị ứng, Bệnh ngứa, Nấm móng, Bạch biến, Mụn trứng cá, Chàm, Sài, Rụng tóc cả mảng, Đồi mồi, Mụn cơm, Vảy cá,..
 Các thế mạnh của phòng khám Đa khoa Đông Phương
