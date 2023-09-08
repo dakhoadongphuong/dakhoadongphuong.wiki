@@ -86,8 +86,9 @@ Khám và điều trị bệnh lậu.
 # 4. Khoa da liễu
 Với đội ngũ chuyên gia da liễu hàng đầu, phòng khám chuyên điều trị cách bệnh về [da liễu](https://dakhoadongphuong.com/da-lieu/).
 Viêm da, Ghẻ, Nấm, Lang ben, Zona thần kinh, Vảy nến, Mề đay, Dị ứng, Bệnh ngứa, Nấm móng, Bạch biến, Mụn trứng cá, Chàm, Sài, Rụng tóc cả mảng, Đồi mồi, Mụn cơm, Vảy cá,..
-Các thế mạnh của phòng khám Đa khoa Đông Phương
-Quy tụ đội ngũ bác sĩ chuyên môn cao
+
+# Các thế mạnh của phòng khám Đa khoa Đông Phương
+## Quy tụ đội ngũ bác sĩ chuyên môn cao
 
 Để trở thành địa chỉ khám chữa bệnh uy tín của đông đảo bệnh nhân, phòng khám Đa khoa Đông Phương luôn không ngừng phát triển nhân lực. Đội ngũ bác sĩ đều có trình độ chuyên môn giỏi. Hầu hết đều đã từng giảng dạy và công tác tại các bệnh viện lớn trên cả nước.
 
@@ -97,13 +98,13 @@ Bên cạnh trình độ chuyên môn tốt, giàu tay nghề, các bác sĩ t�
 
 Cán bộ, nhân viên y tế tại Phòng khám Đông Phương được đào tạo nghiệp vụ chuyên sâu, tuyển chọn kỹ càng trước khi chính thức làm việc tại phòng khám.
 
-Cơ sở vật chất – trang thiết bị tiện nghi
+## Cơ sở vật chất – trang thiết bị tiện nghi
 
 Cơ sở vật chất được phòng khám Đông Phương ưu tiên hàng đầu. Bởi, cơ sở có khang trang, hiện đại sẽ mang lại tâm lý thoải mái và an tâm cho người bệnh điều trị.
 
 Bên cạnh đó, hệ thống các phòng chức năng như: Phòng siêu âm, phòng xét nghiệm, phòng lấy mẫu, tiểu phẫu,… đều được vệ sinh vô trùng cẩn thận. Ngoài ra, trong lúc chờ đợi, người bệnh có thể theo dõi kênh thông tin qua tivi, mạng wifi,…
 
-Công nghệ y khoa – phương pháp hiện đại
+## Công nghệ y khoa – phương pháp hiện đại
 
 Phương pháp điều trị đều được cập nhật từ các nước có nền y học tiên tiến trên thế giới như: Nhật, Mỹ, Đức,… Trước khi đi vào vận hành đều được kiểm tra kỹ lưỡng, được các chuyên gia cử sang học tập bài bản.
 
@@ -116,16 +117,16 @@ Bảo mật thông tin người bệnh
 
 Phòng khám đa khoa Đông Phương xin cam kết bảo mật 100% thông tin cá nhân và bệnh án. Tuyệt đối không cung cấp thông tin khi chưa có sự đồng ý từ phía người bệnh.
 
-Thời gian khám và điều trị linh động.
+## Thời gian khám và điều trị linh động.
 
 Hiện tại, phòng khám hoạt động từ 7h30 -20h hàng ngày, làm việc tất cả các ngày trong tuần bao gồm cả những ngày Lễ. Do đó, mọi người có thể chủ động điều chỉnh thời gian thăm khám phù hợp.
 
-Vị trí thuận lợi
+## Vị trí thuận lợi
 
 Vị trí Phòng khám đa khoa Đông Phương: 497 Quang Trung – Hà Đông – Hà Nội, dọc theo đường quốc lộ 6, cận kề trung tâm thành phố. Với địa lý này, mọi người hoàn toàn có thể di chuyển dễ dàng bằng xe máy, xe buýt, xe khách,…
 
-Phòng khám Đa khoa Đông Phương
-Chi Phí Điều Trị Được Niêm Yết Rõ Ràng, Công Khai
+
+## Chi Phí Điều Trị Được Niêm Yết Rõ Ràng, Công Khai
 
 Vấn đề chi phí được rất nhiều người bệnh quan tâm. Song đến với Đa khoa Nguyễn Trãi người bệnh sẽ không phải lo lắng về vấn đề này.
 
@@ -135,7 +136,7 @@ Các hạng mục siêu âm, xét nghiệm tại đây chỉ dao động từ 5
 
 Để giảm bớt gánh nặng cho bệnh nhân khi đến khám bệnh. Phòng khám luôn có các chương trình ưu đãi về giá. Người bệnh có thể tham khảo trực tiếp trên website hoặc tìm hiểu [TẠI ĐÂY.](https://swt.hbhsz.net/lr/chatpre.aspx?id=lxd68021103&cid=de51ea4ccccd420ba8f95e20b6e4cd20&lng=en&sid=55dd18e661064b76b0ede8652196c5ff&p=https://dakhoadongphuong.com/&rf1=&rf2=&msg=&d=1648441247579&r=&rf1=https%3A//dakhoadongphuong&rf2=.com/category/da-lieu/mun-coc/)
 
-Tư Vấn Online Miễn Phí, Đặt Lịch Khám Online Không Phải Đợi Lâu
+## Tư Vấn Online Miễn Phí, Đặt Lịch Khám Online Không Phải Đợi Lâu
 
 Phòng khám Đa khoa Đông Phương triển khai hệ thống tư vấn trực tuyến miễn phí 24/7. Người bệnh khi gặp vấn đề về sức khoẻ có thể liên hệ ngày với các bác sĩ. Đội ngũ bác sĩ tư vấn được đào tạo bài bản, tận tâm tư vấn cho bệnh.
 
@@ -143,7 +144,7 @@ Ngoài ra, người bệnh có thể đặt lịch khám trước để tiết k
 
 Phòng khám làm việc vào lúc 8h – 20h30 từ thứ 2 – CN, kể cả ngày lễ Tết. Người bệnh dễ dàng đến khám bệnh mà không sợ ảnh hưởng đến công việc. Chi phí khám bệnh vào ngày lễ tết không đổi.
 
-Nhận xét của người bệnh về phòng khám đa khoa Đông Phương
+# Nhận xét của người bệnh về phòng khám đa khoa Đông Phương
 
 Dưới đây là một số kinh nghiệm và chia sẻ của người bệnh đã điều trị tại [Phòng khám Đông Phương](https://dakhoadongphuong.com/)
 
